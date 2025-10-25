@@ -1,0 +1,1 @@
+// This file is no longer needed. Data seeding should be done via Django management commands.

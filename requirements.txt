@@ -1,0 +1,8 @@
+# ...existing code...
+djangorestframework
+# PostgreSQL driver and dotenv
+psycopg2-binary
+python-dotenv
+# JWT auth
+djangorestframework-simplejwt
+# Add other dependencies as needed
